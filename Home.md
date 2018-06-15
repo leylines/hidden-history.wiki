@@ -1,1 +1,6 @@
-[Help](Help)
+Welcome to the Hidden History Wiki 
+
+## Topics
+
+* [Help](Help)
+* [ToDo-list](ToDo)
