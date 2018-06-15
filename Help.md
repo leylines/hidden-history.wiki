@@ -1,5 +1,3 @@
-Welcome to the Hidden History Wiki 
-
 ## AgensBrowser-web
 
 ### Useful commands
