@@ -1,11 +1,15 @@
-### Workflow for adding new Node-Types:
+# Workflows
+
+## New Types
+
+### Adding new Node-Types:
 
 * insert into README
 * add VLabel to cypher/node-types.cypher
-* update list in ods
+* update list in collect.ods
 
-### Workflow for adding new Edge-Types:
+### Adding new Edge-Types:
 
 * insert into README
 * add VNode to cypher/edge-types.cypher
-* update ods
+* update list in collect.ods
