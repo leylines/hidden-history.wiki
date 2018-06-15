@@ -1,6 +1,10 @@
-## AgensBrowser-web
+# AgensBrowser-web
 
-### Useful commands
+## Manual
+
+http://bitnine.net/documentations/agensbrowser-manual-1.0-en.pdf 
+
+## Useful commands
 
 **View all nodes and edges**
 
