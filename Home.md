@@ -5,3 +5,4 @@ Welcome to the Hidden History Wiki
 * [Help](Help)
 * [ToDo-list](ToDo)
 * [Workflows](Workflows)
+* [Costs](Workflows)
