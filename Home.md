@@ -4,4 +4,6 @@ Welcome to the agensgraph wiki!
 
 ## Useful commands
 
-`MATCH (n) OPTIONAL MATCH (n)-[r]->(m) RETURN n,r,m;`
+**Viel all nodes and edges**
+
+`MATCH (n) MATCH (n)-[r]->(m) RETURN n, r, m`
