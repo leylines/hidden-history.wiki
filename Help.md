@@ -20,8 +20,8 @@ http://bitnine.net/documentations/agensbrowser-manual-1.0-en.pdf
 
 `MATCH (n) MATCH (n)-[r]->(m) RETURN n, r, m`
 
-**View node with relations
+**View node with relations**
 `MATCH (n:country {name: 'Switzerland'}) MATCH (m)-[r]-(n) RETURN n, r, m`
 
-**Set node-attributes
+**Set node-attributes**
 `MATCH (n:country {name: 'Switzerland'}) SET n.contributor = 'Joerg Roth'`
