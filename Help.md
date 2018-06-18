@@ -51,5 +51,5 @@ SET r.contributor = 'Joerg Roth';`
 
 **Shortest Path**
 
-`MATCH (p:person { name: 'Benjamin Franklin' }),(c:"order" { name: 'Knights Templar' }), s = shortestPath((p)-[*..15]-(c)) RETURN s;`
+`MATCH (p:person {name: 'Benjamin Franklin' }),(c:"order" {name: 'Knights Templar' }), s = shortestPath((p)-[*..15]-(c)) RETURN s;`
 
