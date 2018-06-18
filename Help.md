@@ -39,6 +39,7 @@ http://bitnine.net/documentations/agensbrowser-manual-1.0-en.pdf
 **Remove node-attributes**
 
 `MATCH (n:country {name: 'Switzerland'}) REMOVE  n.contributor;`
+
 **Set edge-attribute**
 
 `MATCH (:country {name: 'Switzerland'})-[r:belongs_to]->(:continent {name: 'Europe'})
