@@ -49,3 +49,7 @@ SET r.contributor = 'Joerg Roth';`
 
 `MATCH (:country {name: 'Switzerland'})-[r:belongs_to]->(:continent {name: 'Europe'}) REMOVE r.contributor;`
 
+** Shortest Path**
+
+`MATCH (p:person { name: 'Benjamin Franklin' }),(c:"order" { name: 'Knights Templar' }), s = shortestPath((p)-[*..15]-(c)) RETURN s;`
+
