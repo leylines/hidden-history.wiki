@@ -28,7 +28,7 @@ http://bitnine.net/documentations/agensbrowser-manual-1.0-en.pdf
 
 `MATCH (n:country {name: 'Switzerland'}) SET n.contributor = 'Joerg Roth';`
 
-** Set edge-attribute**
+**Set edge-attribute**
 
 `MATCH (:country {name: 'Switzerland'})-[r:belongs_to]->(:continent {name: 'Europe'})
 SET r.scontributor = 'Joerg Roth';`
