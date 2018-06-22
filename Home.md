@@ -4,7 +4,7 @@
 ## TOC
 
 * [Infrastructure and Domain](1-Infrastructure-and-Domain)
-* [Graph Database Docu](Graph-Database-Docu)
+* [Graph Database Docu](2-Graph-Database-Docu)
 * [Help](Help)
 * [Links](Links)
 * [ToDo-list](ToDo)
