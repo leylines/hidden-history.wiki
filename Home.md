@@ -5,8 +5,9 @@
 
 * [Infrastructure and Domain](1.-Infrastructure-and-Domain)
 * [Database Layout](2.-Database-Layout)
-* [Graph Database Docu](3.-Graph-Database-Docu)
-* [Command Examples](4.-Command-Examples)
-* [Links](Links)
+* [Workflows](3.-Workflows)
+* [Links to Related Infos](4.-Links to Related Infos)
+* [Graph Database Docu](5.-Graph-Database-Docu)
+* [Command Examples](6.-Command-Examples)
 * [Roadmap](9.-Roadmap)
-* [Workflows](Workflows)
+
