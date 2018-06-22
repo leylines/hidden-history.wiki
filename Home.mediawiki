@@ -1,16 +1,7 @@
-__TOC__
 
-= Welcome to the Hidden History Wiki =
+# Welcome to the Hidden History Wiki =
 
-== [[Costs|Costs]] ==
-
-{{:Costs}}
-
-== [[Help|Help]] ==
-== [[Links|Links]] ==
-== [[Costs|Costs]] ==
-== [[Costs|Costs]] ==
-
+## TOC
 
 * [Costs](Costs)
 * [Help](Help)
