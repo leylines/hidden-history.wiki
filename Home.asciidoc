@@ -1,6 +1,10 @@
-Welcome to the Hidden History Wiki 
+:toc: macro
+:toc-title:
+:toclevels: 99
 
-__TOC__
+:toc:
+
+Welcome to the Hidden History Wiki 
 
 ## Topics
 
