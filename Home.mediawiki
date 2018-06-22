@@ -1,8 +1,8 @@
 __TOC__
 
-= Welcome to the Hidden History Wiki 
+= Welcome to the Hidden History Wiki =
 
-== [[Costs|Costs]]
+== [[Costs|Costs]] ==
 
 
 * [Costs](Costs)
