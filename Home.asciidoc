@@ -4,9 +4,9 @@
 
 :toc:
 
-Welcome to the Hidden History Wiki 
+= Welcome to the Hidden History Wiki 
 
-## Topics
+== Topics
 
 * [Costs](Costs)
 * [Help](Help)
