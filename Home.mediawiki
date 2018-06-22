@@ -6,9 +6,8 @@
 
 = Welcome to the Hidden History Wiki 
 
-== Topics
+== [[Costs|Costs]]
 
-link:Costs.md(Costs)
 
 * [Costs](Costs)
 * [Help](Help)
