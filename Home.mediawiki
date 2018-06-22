@@ -1,8 +1,4 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
-
-:toc:
+__TOC__
 
 = Welcome to the Hidden History Wiki 
 
