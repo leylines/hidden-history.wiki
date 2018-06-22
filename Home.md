@@ -3,9 +3,9 @@
 
 ## TOC
 
-* [Infrastructure and Domain](1-Infrastructure-and-Domain)
-* [Graph Database Docu](2-Graph-Database-Docu)
-* [Command Examples](3-Command-Examples)
+* [Infrastructure and Domain](1.-Infrastructure-and-Domain)
+* [Graph Database Docu](2.-Graph-Database-Docu)
+* [Command Examples](3.-Command-Examples)
 * [Links](Links)
-* [ToDo-list](ToDo)
+* [Roadmap](9.-Roadmap)
 * [Workflows](Workflows)
