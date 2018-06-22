@@ -21,5 +21,5 @@ http://bitnine.net/documentations/agensbrowser-manual-1.0-en.pdf
 # links to additional documentation
 
 * [Introduction to AgensGraph](http://bitnine.tistory.com/entry/Introduction-to-AgensGraph)
-* https://de.slideshare.net/JoshuaBae/pg-conf-implementing-graph-database-basedon-postgresql
+* [Implementing Graph Database based-on PostgreSQL](https://de.slideshare.net/JoshuaBae/pg-conf-implementing-graph-database-basedon-postgresql)
 * https://www.percona.com/live/17/sites/default/files/slides/AgensGraph.PerconaLive.2017.pptx_.pdf
