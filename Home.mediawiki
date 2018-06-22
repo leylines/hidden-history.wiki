@@ -3,6 +3,10 @@ __TOC__
 = Welcome to the Hidden History Wiki =
 
 == [[Costs|Costs]] ==
+== [[Help|Help]] ==
+== [[Links|Links]] ==
+== [[Costs|Costs]] ==
+== [[Costs|Costs]] ==
 
 
 * [Costs](Costs)
