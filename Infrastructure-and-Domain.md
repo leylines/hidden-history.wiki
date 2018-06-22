@@ -1,4 +1,4 @@
-# Costs of Infrastructure and Domain
+# Costs
 
 ## Costs per year
 
