@@ -9,5 +9,5 @@
 * [Links to Related Infos](4.-Links-to-Related-Infos)
 * [Graph Database Docu](5.-Graph-Database-Docu)
 * [Command Examples](6.-Command-Examples)
-* [Roadmap](9.-Roadmap)
+* [Roadmap](7.-Roadmap)
 
