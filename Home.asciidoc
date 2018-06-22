@@ -8,6 +8,8 @@
 
 == Topics
 
+link:Costs
+
 * [Costs](Costs)
 * [Help](Help)
 * [Links](Links)
