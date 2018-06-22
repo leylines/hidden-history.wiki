@@ -1,7 +1,7 @@
 
 # Welcome to the Hidden History Wiki
 
-## TOC
+## Table of Content
 
 * [Infrastructure and Domain](1.-Infrastructure-and-Domain)
 * [Database Layout](2.-Database-Layout)
