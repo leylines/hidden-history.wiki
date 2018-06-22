@@ -1,9 +1,9 @@
-= Costs of Infrastructure and Domain =
+= Costs of Infrastructure and Domain
 
-== Costs per year ==
+== Costs per year
 
-{|
-!|Cost Point!!Period!!Cost!!Total/year!!Status|-
+|Cost Point|Period|Cost|Total/year|Status|
+|---|---|---|---|---|
 |Domain (hidden-history.ch)||year||SFr. 15.90||SFr. 15.90||:heavy_check_mark:|-
 |Root-Server (hosted on maps.leylines.ch)||month||" "||" "||:heavy_check_mark:|-
 |}
