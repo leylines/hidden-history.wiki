@@ -3,7 +3,7 @@
 
 ## TOC
 
-* [Costs](Costs)
+* [Infrastructure and Domain](Infrastructure and Domain)
 * [Help](Help)
 * [Links](Links)
 * [ToDo-list](ToDo)
