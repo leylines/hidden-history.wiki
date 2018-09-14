@@ -2,6 +2,6 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |Washington DC|Capitol|Dome||Washington Monument|Obelisk||Lincoln Memorial|columned temple||Water/Tidal Basin|masculine (Lincoln)|
 |Vatican|Petersdom|Dome||Vatican obelisk|Obelisk||St. Peter's Square|columned circle||Water/?|masculine (St. Peter)|
+|Paris|La Madeleine|Dome||Luxor Obelisk|Obelisk||La Madeleine|columned temple||Water/Palais Garnier|feminime ( Mary Magdalene)|
 |Istanbul||||||||||||
-|Paris||||||||||||
 |||||||||||||
