@@ -7,5 +7,6 @@
 |Istanbul|Hagia Sophia/Church of the Holy Apostles|Dome||Obelisk of Theodosius|Obelisk||Basilica Cistern|||Water/Basilica Cistern|feminime (Sophia)|
 |London|Saint Paul´s Cathedral/Temple Church (St. Mary)|Dome||Cleopatra's Needle|Obelisk||Temple Church (St. Mary)|columned temple||Water/River Fleet||
 |Munich|Munich Frauenkirche||||||||||feminime (Maria)|
+|Dresden|Dresden Frauenkirche|Dome|||||||||feminime|
 
 (1) https://kurier.at/leben/groesstes-wasserreservoir-aus-dem-alten-rom-entdeckt-bei-ausgrabungen-fuer-bau-einer-neuen-u-bahn-linie/100.551.937
